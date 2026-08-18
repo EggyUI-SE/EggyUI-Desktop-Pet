@@ -1,14 +1,12 @@
 # EggyUI Desktop Pet
 
-这个桌宠原来是[Sylphy-0xd3ac](https://github.com/Sylphy-0xd3ac)做的，之前一直没有开源而且删库了，现在我们皮蛋自媒找到这些代码以后就开源出来了（）
-
-**本软件是EggyUI的一部分，~~请勿分发！~~**（感谢皮蛋自媒开源）
+这个桌宠原来是[Sylphy-0xd3ac](https://github.com/Sylphy-0xd3ac)做的，之前一直没有开源而且删库了，现在我们找到这些代码以后就开源出来了。
 
 这是一款桌宠软件，使用Python 3.13.1 + PySide6开发。
 
 ## 文档
 
-~~请看docs目录~~（骗你的其实没有）
+~~请看docs目录~~（目前还没有）
 
 ## 使用方法
 
